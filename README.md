@@ -1,5 +1,15 @@
-# 💫 About Me:
-Hi! I'm Hiloni, a passionate Computer Science Engineering student with a strong interest in Web Development, Artificial Intelligence, and Automation.<br>I enjoy creating responsive web applications, exploring emerging technologies, and transforming ideas into practical projects. I have hands-on experience with technologies like HTML, CSS, JavaScript, React.js, Java, Python, and Tailwind CSS.<br>I'm currently exploring AI, Agentic AI, and intelligent automation while continuously improving my problem-solving and development skills.<br>I believe in continuous learning, building meaningful projects, and growing through real-world experiences. I'm always excited to learn new technologies, collaborate with developers, and contribute to innovative solutions.<br>My goal is to become a skilled software developer and use technology to solve real-world problems.
+# 💫 About Me
+
+- 👩‍💻 Hi, I'm **Hiloni**, a Computer Science Engineering student passionate about technology and innovation.
+- 💻 Interested in **Web Development, Artificial Intelligence, and Automation**.
+- 🚀 Enjoy building responsive web applications and turning creative ideas into practical projects.
+- 🛠️ **Technical Skills:** HTML, CSS, JavaScript, React.js, Tailwind CSS, Java, and Python.
+- 🤖 Currently exploring **Agentic AI, Machine Learning, and AI-powered Automation**.
+- 🧩 Love solving problems, learning new technologies, and developing innovative solutions.
+- 🤝 Open to collaboration, internships, and opportunities to learn and grow.
+- 🎯 **Goal:** To become a skilled software developer and build technology-driven solutions that solve real-world problems.
+
+✨ *Learn • Build • Innovate • Grow*
 
 
 ## 🌐 Socials:
